@@ -1,0 +1,27 @@
+# .gitignore
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+*.pyc
+
+# Go
+/bin/
+vendor/
+
+# Java
+target/
+*.class
+.gradle/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
